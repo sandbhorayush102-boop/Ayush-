@@ -1,0 +1,38 @@
+# Exploratory Data Analysis (EDA) Project
+
+# Importing required libraries
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Creating a sample dataset
+data = {
+    "Student": ["A", "B", "C", "D", "E"],
+    "Marks": [78, 85, 90, 67, 88],
+    "Study_Hours": [4, 5, 6, 3, 5]
+}
+
+# Converting data into a DataFrame
+df = pd.DataFrame(data)
+
+# Displaying the dataset
+print("Dataset:")
+print(df)
+
+# Showing basic statistical summary
+print("\nStatistical Summary:")
+print(df.describe())
+
+# Finding correlation between numerical columns
+print("\nCorrelation:")
+print(df.corr(numeric_only=True))
+
+# Creating a simple bar chart
+plt.bar(df["Student"], df["Marks"])
+
+# Adding labels and title
+plt.xlabel("Students")
+plt.ylabel("Marks")
+plt.title("Student Marks Analysis")
+
+# Displaying the graph
+plt.show()
